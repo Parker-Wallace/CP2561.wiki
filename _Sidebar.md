@@ -1,3 +1,3 @@
-* main
-* assignments
-    * [Assignment 1: Exception Handling](https://github.com/Parker-Wallace/Java2ParkerWallace/wiki/Assignment-1-Exception-Handling)
+- [Welcome](/Home.md)
+- Assignments
+    - [Assignment 1: Exception Hanlding](/Assignment-1-Exception-Handling.md)

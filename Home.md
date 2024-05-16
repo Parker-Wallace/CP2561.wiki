@@ -4,3 +4,7 @@
 >Being a student of this course my code is subject to errors and poor practices. this wiki will also serve as practice for documentation and organization of my coursework.
 
 # Contents
+week 1
+- exceptiion handling
+- try catch
+- assertions
