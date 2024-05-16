@@ -1,5 +1,3 @@
-# Assignment #1 Exception Handling ( 42 marks total)
-___
 1. Question: What exception types can be caught by the following handler? (2 marks)
 
 ```java
@@ -39,7 +37,7 @@ public static void cat(File file) {
 
 4. Exercise: Use your solution to the “May 7th Review Exercise”, where you created
 a simple program demonstrating a class heirarchy of shapes. (If you didn’t complete
-this, you may use the zipped folder “review_soln.zip” posted on d2l) ( 12 marks )
+this, you may use the the following [link](https://github.com/Parker-Wallace/Java2ParkerWallace/tree/master/src/main/java/ClassWork/May7thReviewExercise) to the exercise solution) ( 12 marks )
    1. Create an InvalidShapeParameterException object ( 3 marks )
          - The object should extend exception 
          - It should contain a private static final string called MSG that says “Shape parameter is not
