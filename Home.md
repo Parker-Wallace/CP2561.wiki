@@ -1,10 +1,27 @@
-# CP2561 Java Programming II
-> The following wiki contains all the necessary course material including Tests, Assignments, Projects, and Documentation of the coded answers thereof.
+# Welcome to the CP2561 Java Programing II
 
->Being a student of this course my code is subject to errors and poor practices. this wiki will also serve as practice for documentation and organization of my coursework.
+> this course is a part of CNA's Software Development Co-op course and contains all distributable Materials.
 
-# Contents
-week 1
-- exceptiion handling
-- try catch
-- assertions
+included in this wiki and adjoining repository
+
+- Practice Work
+
+- Assignments
+
+- Projects
+
+- Tests (when made available)
+
+## Contents
+
+### Assignments
+
+| Page | Description| Code |
+|---|---|---|
+|[Assignment 01](https://github.com/Parker-Wallace/CP2561/wiki/Assignment-1-Exception-Handling)|Introduction to exception handling and the `try{...} catch{}...` block||
+
+### ClassWork
+
+| Page |Description| Code |
+|---|---|---|
+|[Fun With IO & Files](https://github.com/Parker-Wallace/CP2561/wiki/UtilizingIOFiles)|Introduction to `stream` and working with files||
