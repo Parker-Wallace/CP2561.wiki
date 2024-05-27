@@ -1,0 +1,32 @@
+## Utlizing IO Files and the PrintStream
+
+1. Create a program which picks a number between 1 and 100 and asks the user to guess the number.  
+    - If the number is incorrect, the program should either indicate if the guess is too high or too low.
+
+2. The program will store information about the guesses the user makes in a file named gamelog.txt
+
+3. Each time a guess is made the program will record the user's guess on a new line.
+
+4. When the correct guess is made, the program should exit.
+   - write all files to a folder named "logs".
+   - concatenate the current timestamp to the "gamelog" file.  This way each time you play the game you get a unique file.
+
+5. Create a new program which loops through and opens every file in the logs folder.  The program should calculate the average number of guesses when playing the game.
+
+[solution](https://github.com/Parker-Wallace/CP2561/tree/master/src/main/java/ClassWork/FunWithIOandFiles)
+
+## Working With Serialization and Writing to XML
+
+Using the 2nd May 21st Exercise as a starter, modify the guess game logging and analysis to use Serialization.
+
+You can use the files on d2l under "Exercise Solution", or you can use your own code as the starter.
+
+Modify the first exercise to output an xml file which uses JAXB serialization for each game log.
+
+For the program which analyzes the game log, use JAXB de-serialization to load xml into an object which represents the game log.
+
+Hints:
+
+You will need to create a new class which represents a game log and is a POJO
+
+[solution](https://github.com/Parker-Wallace/CP2561/tree/master/src/main/java/ClassWork/WorkingWithSerialization)
