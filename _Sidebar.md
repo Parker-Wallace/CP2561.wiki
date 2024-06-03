@@ -1,6 +1,7 @@
 - [Welcome](/Home.md)
 - Assignments
     - [Assignment 1: Exception Hanlding](https://github.com/Parker-Wallace/CP2561/wiki/Assignment-1-Exception-Handling)
+    - [Assignment 2: Working With Files](https://github.com/Parker-Wallace/CP2561/wiki/Assignment-2-Files)
 - ClassWork
     - [Utilizing IO Files](https://github.com/Parker-Wallace/CP2561/wiki/Classwork#Utlizing-IO-Files-and-the-PrintStream)
     - [Serialization](https://github.com/Parker-Wallace/CP2561/wiki/Classwork#Working-With-Serialization-and-Writing-to-XML)
