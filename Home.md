@@ -20,6 +20,7 @@ included in this wiki and adjoining repository
 |---|---|---|
 |[Assignment 01](https://github.com/Parker-Wallace/CP2561/wiki/Assignment-1-Exception-Handling)|Introduction to exception handling and the `try{...} catch{}...` block|[Link](https://github.com/Parker-Wallace/CP2561/tree/master/src/main/java/Assignments/A1Exceptions)|
 |[Assignment 2: Working With Files](https://github.com/Parker-Wallace/CP2561/wiki/Assignment-2-Files)|Utilization of `BufferedReader.Writer` and Serialization|[Link](https://github.com/Parker-Wallace/CP2561/tree/master/src/main/java/Assignments/A2Serialization)|
+|[Assignment 3: Strings and RegEx](https://github.com/Parker-Wallace/CP2561/wiki/Assignment-3-String-Manipulation)|wokring with string manipulation and regular expressiosn|(https://github.com/Parker-Wallace/CP2561/tree/master/src/main/java/Assignments/A3RegEx)|
 
 ### ClassWork
 
